@@ -1,0 +1,4 @@
+asset,asset_type,asset_owner,total_alerts,high_alerts,medium_alerts,low_alerts,events,sources
+LAB-01,Not specified in source,Lab Operations Team (assumed; confirm with fictional lab owner),9,3,2,4,health_check; login_failed; policy_denied,lab-endpoint; lab-gateway; lab-service
+LAB-02,Not specified in source,Lab Operations Team (assumed; confirm with fictional lab owner),7,2,1,4,health_check; login_failed; policy_denied,lab-endpoint; lab-gateway; lab-service
+LAB-03,Not specified in source,Lab Operations Team (assumed; confirm with fictional lab owner),8,1,7,0,health_check; login_failed; policy_denied,lab-endpoint; lab-gateway; lab-service

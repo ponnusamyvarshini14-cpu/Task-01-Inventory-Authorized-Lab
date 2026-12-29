@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"Inventory should be generated with 24 records and 3 assets","Inventory generated successfully with 24 records and 3 assets",PASS,Evidence/Test-01-Normal-Input.png; Evidence/Test-01-Normal-Run-Log.txt
+T02,Missing or empty input,"Program should show an error for empty CSV","ValueError: Input CSV is empty or has no header row",PASS,Evidence/Test-02-Empty-Input.png
+T03,Constraint violation,"Program should reject invalid severity","ValueError: Invalid severity 'critical123' at CSV row 2. Allowed values: high, low, medium",PASS,Evidence/Test-03-Invalid-Data.png

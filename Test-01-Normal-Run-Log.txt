@@ -1,0 +1,11 @@
+Review rerun on Linux: python3 inventory.py
+
+SUCCESS: Inventory created.
+Input records processed: 24
+Unique assets inventoried: 3
+Output file: Working-Files/Inventory.csv
+
+Inventory summary:
+LAB-01: total=9, high=3, medium=2, low=4
+LAB-02: total=7, high=2, medium=1, low=4
+LAB-03: total=8, high=1, medium=7, low=0
